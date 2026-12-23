@@ -1,0 +1,40 @@
+{
+  "name": "nhaccu1",
+  "version": "1.0.0",
+  "description": "Nhaccu1 - Harmonia Music Store: Gộp chung Angular Frontend & Next.js Data API",
+  "scripts": {
+    "dev": "concurrently -n \"API-DATA,ANGULAR-WEB\" -c \"blue,green\" \"next dev -p 3000\" \"ng serve --port 4200 --proxy-config proxy.conf.json\"",
+    "api": "next dev -p 3000",
+    "web": "ng serve --port 4200 --proxy-config proxy.conf.json",
+    "build": "npm run build:api && npm run build:web",
+    "build:api": "next build",
+    "build:web": "ng build",
+    "start": "next start -p 3000",
+    "db": "json-server db.json -p 3001"
+  },
+  "dependencies": {
+    "@angular/common": "^22.2.0",
+    "@angular/compiler": "^22.2.0",
+    "@angular/core": "^22.2.0",
+    "@angular/forms": "^22.2.0",
+    "@angular/platform-browser": "^22.2.0",
+    "@angular/router": "^22.2.0",
+    "next": "16.3.3",
+    "nodemailer": "^10.1.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.2.0",
+    "@angular/cli": "^22.2.0",
+    "@angular/compiler-cli": "^22.2.0",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "concurrently": "^9.2.5",
+    "json-server": "^1.0.0-beta.15",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2"
+  }
+}

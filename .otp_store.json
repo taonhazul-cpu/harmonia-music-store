@@ -1,0 +1,53 @@
+{
+  "otps": {
+    "forgot-password:nha@gmail.com": {
+      "code": "313260",
+      "type": "forgot-password",
+      "email": "nha@gmail.com",
+      "expiresAt": 1792223165116,
+      "extraData": {
+        "userId": 7,
+        "fullName": "nguyen tan nha"
+      },
+      "createdAt": "2026-10-17T07:36:05.117Z"
+    }
+  },
+  "emailLogs": [
+    {
+      "id": "mail-1792222621232",
+      "to": "aha@gmail.com",
+      "subject": "Harmonia Music - Xác nhận đăng ký tài khoản mới",
+      "code": "252352",
+      "type": "register",
+      "preview": "Xin chào! Mã xác nhận đăng ký tài khoản Harmonia của bạn là: 252352. Mã có hiệu lực trong 10 phút.",
+      "sentAt": "2026-10-17T07:37:01.232Z"
+    },
+    {
+      "id": "mail-1792222565117",
+      "to": "nha@gmail.com",
+      "subject": "Harmonia Music - Mã xác nhận đặt lại mật khẩu",
+      "code": "313260",
+      "type": "forgot-password",
+      "preview": "Xin chào! Bạn vừa yêu cầu đặt lại mật khẩu Harmonia. Mã xác nhận của bạn là: 313260. Mã có hiệu lực trong 10 phút.",
+      "sentAt": "2026-10-17T07:36:05.117Z"
+    },
+    {
+      "id": "mail-1792215356225",
+      "to": "test_sim_1792215355908@harmonia.vn",
+      "subject": "Harmonia Music - Mã xác nhận đặt lại mật khẩu",
+      "code": "180043",
+      "type": "forgot-password",
+      "preview": "Xin chào! Bạn vừa yêu cầu đặt lại mật khẩu Harmonia. Mã xác nhận của bạn là: 180043. Mã có hiệu lực trong 10 phút.",
+      "sentAt": "2026-10-17T05:35:56.225Z"
+    },
+    {
+      "id": "mail-1792215355958",
+      "to": "test_sim_1792215355908@harmonia.vn",
+      "subject": "Harmonia Music - Xác nhận đăng ký tài khoản mới",
+      "code": "180250",
+      "type": "register",
+      "preview": "Xin chào! Mã xác nhận đăng ký tài khoản Harmonia của bạn là: 180250. Mã có hiệu lực trong 10 phút.",
+      "sentAt": "2026-10-17T05:35:55.958Z"
+    }
+  ]
+}

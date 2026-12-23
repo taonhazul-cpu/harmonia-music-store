@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-admin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="64" fill="url(#grad-admin)" />
+  <!-- Head -->
+  <circle cx="64" cy="46" r="22" fill="#1e293b" />
+  <!-- Crown or Music Note -->
+  <path d="M52 28 L64 20 L76 28 L72 34 L56 34 Z" fill="#fef3c7" />
+  <!-- Body -->
+  <path d="M28 106 C28 84, 44 76, 64 76 C84 76, 100 84, 100 106 Z" fill="#1e293b" />
+</svg>

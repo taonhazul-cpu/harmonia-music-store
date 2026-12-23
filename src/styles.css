@@ -1,0 +1,180 @@
+/* Global styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b1120;
+  color: #f1f5f9;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* Badge glow effects */
+.badge-glow {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.35);
+}
+
+/* ==========================================================================
+   ADMIN SECTION FONT SIZE CONFIGURATION (Cỡ chữ chuẩn 14px cho toàn bộ trang Admin)
+   ========================================================================== */
+app-admin-dashboard,
+app-admin-products,
+app-admin-add-product,
+app-admin-orders,
+app-admin-chat,
+app-admin-users,
+app-admin-categories,
+app-admin-customers,
+app-admin-payments,
+app-admin-music,
+app-admin-sidebar {
+  font-size: 14px !important;
+}
+
+/* Nâng cấp toàn bộ các nhãn, text nhỏ trong admin thành 14px */
+app-admin-dashboard .text-xs,
+app-admin-products .text-xs,
+app-admin-add-product .text-xs,
+app-admin-orders .text-xs,
+app-admin-chat .text-xs,
+app-admin-users .text-xs,
+app-admin-categories .text-xs,
+app-admin-customers .text-xs,
+app-admin-payments .text-xs,
+app-admin-music .text-xs,
+app-admin-sidebar .text-xs,
+app-admin-dashboard .text-\[10px\],
+app-admin-products .text-\[10px\],
+app-admin-add-product .text-\[10px\],
+app-admin-orders .text-\[10px\],
+app-admin-chat .text-\[10px\],
+app-admin-users .text-\[10px\],
+app-admin-categories .text-\[10px\],
+app-admin-customers .text-\[10px\],
+app-admin-payments .text-\[10px\],
+app-admin-music .text-\[10px\],
+app-admin-sidebar .text-\[10px\],
+app-admin-dashboard .text-\[11px\],
+app-admin-products .text-\[11px\],
+app-admin-add-product .text-\[11px\],
+app-admin-orders .text-\[11px\],
+app-admin-chat .text-\[11px\],
+app-admin-users .text-\[11px\],
+app-admin-categories .text-\[11px\],
+app-admin-customers .text-\[11px\],
+app-admin-payments .text-\[11px\],
+app-admin-music .text-\[11px\],
+app-admin-sidebar .text-\[11px\],
+app-admin-dashboard .text-\[9px\],
+app-admin-products .text-\[9px\],
+app-admin-add-product .text-\[9px\],
+app-admin-orders .text-\[9px\],
+app-admin-chat .text-\[9px\],
+app-admin-users .text-\[9px\],
+app-admin-categories .text-\[9px\],
+app-admin-customers .text-\[9px\],
+app-admin-payments .text-\[9px\],
+app-admin-music .text-\[9px\],
+app-admin-sidebar .text-\[9px\],
+app-admin-dashboard .text-\[12px\],
+app-admin-products .text-\[12px\],
+app-admin-add-product .text-\[12px\],
+app-admin-orders .text-\[12px\],
+app-admin-chat .text-\[12px\],
+app-admin-users .text-\[12px\],
+app-admin-categories .text-\[12px\],
+app-admin-customers .text-\[12px\],
+app-admin-payments .text-\[12px\],
+app-admin-music .text-\[12px\],
+app-admin-sidebar .text-\[12px\] {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* Form inputs, selects, textareas, table cells, buttons trong admin */
+app-admin-dashboard input,
+app-admin-products input,
+app-admin-add-product input,
+app-admin-orders input,
+app-admin-chat input,
+app-admin-users input,
+app-admin-categories input,
+app-admin-customers input,
+app-admin-payments input,
+app-admin-music input,
+app-admin-dashboard select,
+app-admin-products select,
+app-admin-add-product select,
+app-admin-orders select,
+app-admin-users select,
+app-admin-categories select,
+app-admin-customers select,
+app-admin-payments select,
+app-admin-music select,
+app-admin-dashboard textarea,
+app-admin-products textarea,
+app-admin-add-product textarea,
+app-admin-chat textarea,
+app-admin-dashboard table,
+app-admin-products table,
+app-admin-orders table,
+app-admin-categories table,
+app-admin-customers table,
+app-admin-users table,
+app-admin-payments table,
+app-admin-music table,
+app-admin-dashboard th,
+app-admin-dashboard td,
+app-admin-products th,
+app-admin-products td,
+app-admin-orders th,
+app-admin-orders td,
+app-admin-categories th,
+app-admin-categories td,
+app-admin-customers th,
+app-admin-customers td,
+app-admin-users th,
+app-admin-users td,
+app-admin-payments th,
+app-admin-payments td,
+app-admin-music th,
+app-admin-music td,
+app-admin-dashboard button,
+app-admin-products button,
+app-admin-add-product button,
+app-admin-orders button,
+app-admin-chat button,
+app-admin-users button,
+app-admin-categories button,
+app-admin-customers button,
+app-admin-payments button,
+app-admin-music button,
+app-admin-sidebar button,
+app-admin-sidebar a {
+  font-size: 14px !important;
+}
